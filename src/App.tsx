@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
+import { Analytics } from "@vercel/analytics/react";
 import MenuHeader from "./components/MenuHeader";
 import MenuList from "./components/MenuList";
 import CartBar from "./components/CartBar";
@@ -15,6 +16,7 @@ export default function App() {
       <CartBar />
       <Cart />
       <SpeedInsights />
+      <Analytics />
     </div>
   );
 }
